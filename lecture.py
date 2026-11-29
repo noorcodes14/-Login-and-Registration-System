@@ -1,9 +1,0 @@
-name="anousha"
-price=300
-age=19
-is_student=True
-is_raining=False
-print(type(age))
-print(type(price))
-print(type(name))
-print(type(is_student))
