@@ -1,24 +1,35 @@
+while True:
+    print("\n===== ADVANCED CALCULATOR =====")
+    print("1. Addition (+)")
+    print("2. Subtraction (-)")
+    print("3. Multiplication (*)")
+    print("4. Division (/)")
+    print("5. Exit")
 
-print("===== SIMPLE PYTHON CALCULATOR =====")
+    choice = input("Enter your choice (1-5): ")
 
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
+    if choice == "5":
+        print("Calculator closed. Thank you!")
+        break
 
-print("\nChoose an operation:")
-print("1. Addition (+)")
-print("2. Subtraction (-)")
-print("3. Multiplication (*)")
-print("4. Division (/)")
+    if choice not in ["1", "2", "3", "4"]:
+        print("Invalid choice! Please try again.")
+        continue
 
-choice = input("Enter your choice: ")
+    num1 = float(input("Enter first number: "))
+    num2 = float(input("Enter second number: "))
 
-# Dictionary of operations
-operations = {
-    "1": num1 + num2,
-    "2": num1 - num2,
-    "3": num1 * num2,
-    "4": num1 / num2 if num2 != 0 else "Cannot divide by zero"
-}
+    if choice == "1":
+        print("Result:", num1 + num2)
 
-# Display result
-print("Result =", operations.get(choice, "Invalid choice"))
+    elif choice == "2":
+        print("Result:", num1 - num2)
+
+    elif choice == "3":
+        print("Result:", num1 * num2)
+
+    elif choice == "4":
+        if num2 == 0:
+            print("Error! Cannot divide by zero.")
+        else:
+            print("Result:", num1 / num2)
